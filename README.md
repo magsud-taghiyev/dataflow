@@ -36,6 +36,6 @@ Python 3.12 ilə aşağıdakı əmrləri layihə qovluğunda icra edin və `http
 
 ~~~powershell
 py -3.12 -m venv .venv
-..venvScriptspython.exe -m pip install -r requirements.txt
-..venvScriptspython.exe -m streamlit run app.py --server.address 127.0.0.1
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1
 ~~~
